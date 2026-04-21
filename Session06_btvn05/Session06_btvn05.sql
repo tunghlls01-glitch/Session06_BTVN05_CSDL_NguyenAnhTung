@@ -34,8 +34,6 @@ WHERE room_id NOT IN (
 	Sự xuất hiện của NULL trong tập làm cho mệnh đề x != NULL
     không thể xác định (UNKNOWN), khiến toàn bộ phép hội (AND) trở thành UNKNOWN. Do đó, điều kiện x không thuộc S 
     sẽ không bao giờ đúng với mọi x, dấn đến kết quả rỗng
-/
-S không bao giờ đúng với mọi x, dẫn đến tập kết quả rỗng.
 */
 /*
 Giữ toàn bộ Rooms
